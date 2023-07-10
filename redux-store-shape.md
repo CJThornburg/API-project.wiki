@@ -9,7 +9,6 @@ store = {
       [groupId]: {
         groupData,
       },
-      optionalOrderedList: [],
     },
     singleGroup: {
       groupData,
@@ -18,6 +17,7 @@ store = {
         organizerData,
       },
       Venues: [venuesData],
+      events: [eventData]
     },
   },
   events: {
